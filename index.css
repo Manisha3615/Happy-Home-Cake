@@ -1,0 +1,79 @@
+
+* {box-sizing: border-box;}
+body {font-family: 'Abril Fatface', serif;
+  margin: 0;
+  padding:0;
+}
+.mySlides {display: none;}
+img {vertical-align: middle;
+    max-width: 100%;
+    height: auto;
+}
+
+.slideshow-container {
+    max-width: 1500px;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* .text {
+  color: #460000;
+  font-size: 35px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgb(252, 252, 252);
+} */
+
+.active {
+  background-color: #717171;
+}
+
+@keyframes fade {
+  from {opacity: .2} 
+  to {opacity: 1}
+}
+
+
+.fade {
+    animation-name: fade;
+    animation-duration: 2s;
+}
+.welcome {
+    text-align: center;
+    margin: 20px;
+    font-family: 'Abril Fatface', serif;
+    font-size: clamp(22px, 4vw, 36px);
+}
+.freshlybaked
+{
+    color: #c0863aff; 
+    font-family: 'Abril Fatface', serif;
+    font-size: 40px;
+    line-height: 1.2;
+}
+@media (max-width: 576px) {
+  .freshlybaked {
+        font-size: 26px;
+  }
+  .welcome {
+        font-size: 22px;
+        margin: 12px;
+  }
+  .slideshow-container img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+  }
+}
+@media (max-width: 992px) {
+    .freshlybaked {
+        font-size: 32px;
+    }
+    .welcome {
+        font-size: 26px;
+    }
+}
